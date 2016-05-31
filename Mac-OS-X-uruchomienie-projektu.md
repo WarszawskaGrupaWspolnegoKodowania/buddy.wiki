@@ -12,8 +12,9 @@ Przenieście się do folderu, gdzie macie projekt buddy (najprawdopodobniej `cd 
 
 W pierwszym kroku zainstalujcie homebrew, jeśli jeszcze nie macie:
 
-`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-`
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
 
 Zainstalujcie VirtualBox: 
 
